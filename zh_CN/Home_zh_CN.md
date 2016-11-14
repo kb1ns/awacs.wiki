@@ -16,12 +16,12 @@ AWACS是一款针对Java应用, 无代码侵入的开源APM. 基于插件的架�
 
 ## 文档索引
 
-- [开始]()
-    * [一个简单的例子]()
-    * [在容器中使用]()
-    * [使用stacktrace插件]()
-    * [使用mxbean插件]()
-    * [AWACS集群]()
+- [开始](wiki/Begin_zh_CN.md)
+    * [一个简单的例子](wiki/Begin_zh_CN.md#一个简单的例子)
+    * 在容器中使用
+    * 使用stacktrace插件
+    * 使用mxbean插件
+    * AWACS集群
 
 - [扩展AWACS]()
     * [一个简单的例子]()
