@@ -1,10 +1,16 @@
 ## Welcome to AWACS
 
-[wiki]()
+[wiki, coming soon]()
+
+## 功能特点
+
+- 实时的监控与报警
+- 无代码侵入
+- 基于插件的架构
+- 非常小的性能影响
+- 支持自定义插件和上报数据存储
 
 ## 架构概述
-
-AWACS是一款针对Java应用, 无代码侵入的开源APM. 基于插件的架构使AWACS有非常高的可定制性, 开发者可以自己开发插件.
 
 ![](static/structure.jpg)
 
