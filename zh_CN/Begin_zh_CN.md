@@ -40,7 +40,7 @@
 以tomcat为例, 在$CATALINA_HOME/bin/catalina.sh中找到$JAVA_OPTS环境变量, 在下一行添加:
 
     ```
-        JAVA_OPTS="$JAVA_OPTS -javaagent:/env/src/awacs-agent.jar=http://127.0.0.1:7200"
+    JAVA_OPTS="$JAVA_OPTS -javaagent:/env/src/awacs-agent.jar=http://127.0.0.1:7200"
     ```
 
 然后启动重启tomcat即可(注意=后面的是awacs服务端的地址, http前缀不能省略)
