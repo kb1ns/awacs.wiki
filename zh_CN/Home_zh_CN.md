@@ -24,7 +24,9 @@
 
 - [开始](Begin_zh_CN)
     * [一个简单的例子](Begin_zh_CN#一个简单的例子)
-    * 在容器中使用
+    * [在容器中使用](Begin_zh_CN#在容器中使用)
+    * [配置](Begin_zh_CN#配置)
+    * [插件](Begin_zh_CN#插件)
     * 使用stacktrace插件
     * 使用mxbean插件
     * AWACS集群
